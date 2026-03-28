@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Love Story ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Music -->
+    <audio id="backgroundMusic" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <button class="music-toggle" id="musicToggle" title="Toggle Music">
+                <i class="fas fa-music"></i>
+            </button>
+            <div class="page-indicator">
+                <span id="currentPage">Page 1</span> / 15
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="page-container">
+        <!-- Page 0: Landing Page -->
+        <section class="page active" id="page0">
+            <div class="landing-hero">
+                <div class="hero-content">
+                    <h1 class="hero-title fade-in">I Have Something Special For You ❤️</h1>
+                    <p class="hero-subtitle fade-in-delay">A story of us, told with love</p>
+                    <button class="btn-primary" onclick="navigateToPage(1)">
+                        <span>Click to Begin Our Story</span>
+                        <i class="fas fa-heart"></i>
+                    </button>
+                </div>
+                <div class="star-animation"></div>
+            </div>
+        </section>
+
+        <!-- Page 1: First Meeting -->
+        <section class="page" id="page1">
+            <div class="page-content">
+                <h2 class="page-title">The Day We Met</h2>
+                <div class="meeting-section">
+                    <div class="meeting-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Crect fill='%23FFE5E5' width='400' height='400'/%3E%3Ccircle cx='200' cy='200' r='100' fill='%23FFB6D9' opacity='0.3'/%3E%3Ctext x='200' y='220' font-size='80' text-anchor='middle' fill='%23FF69B4'%3E💕%3C/text%3E%3C/svg%3E" alt="First Meeting">
+                    </div>
+                    <div class="typing-text">
+                        <p id="typingContent"></p>
+                    </div>
+                </div>
+                <div class="page-nav">
+                    <button class="btn-nav" onclick="navigateToPage(0)"><i class="fas fa-arrow-left"></i> Back</button>
+                    <button class="btn-nav" onclick="navigateToPage(2)">Next <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 2: First Conversation -->
+        <section class="page" id="page2">
+            <div class="page-content">
+                <h2 class="page-title">Our First Conversation</h2>
+                <div class="chat-container">
+                    <div class="message you">You: Hi! 👋</div>
+                    <div class="message me">Me: Hey! How are you doing? 😊</div>
+                    <div class="message you">You: I'm doing great! And you?</div>
+                    <div class="message me">Me: Even better now that we're talking 💭</div>
+                    <div class="message you">You: Aww, you're so sweet! ☺️</div>
+                    <div class="message me">Me: That's you though 💕</div>
+                    <div class="message you">You: Stop, you're making me blush! 😊</div>
+                    <div class="message me">Me: That was the plan ❤️</div>
+                </div>
+                <div class="page-nav">
+                    <button class="btn-nav" onclick="navigateToPage(1)"><i class="fas fa-arrow-left"></i> Back</button>
+                    <button class="btn-nav" onclick="navigateToPage(3)">Next <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 3: Memories -->
+        <section class="page" id="page3">
+            <div class="page-content">
+                <h2 class="page-title">Our Beautiful Memories</h2>
+                <div class="memories-grid">
+                    <div class="memory-card">
+                        <div class="memory-image">
+                            <svg viewBox="0 0 300 200"><rect fill="#FFE5E5" width="300" height="200"/><text x="150" y="110" font-size="60" text-anchor="middle">🎬</text></svg>
+                        </div>
+                        <p class="memory-caption">Our first movie night</p>
+                    </div>
+                    <div class="memory-card">
+                        <div class="memory-image">
+                            <svg viewBox="0 0 300 200"><rect fill="#FFF0E5" width="300" height="200"/><text x="150" y="110" font-size="60" text-anchor="middle">🎂</text></svg>
+                        </div>
+                        <p class="memory-caption">Birthday celebrations</p>
+                    </div>
+                    <div class="memory-card">
+                        <div class="memory-image">
+                            <svg viewBox="0 0 300 200"><rect fill="#E5F5FF" width="300" height="200"/><text x="150" y="110" font-size="60" text-anchor="middle">✈️</text></svg>
+                        </div>
+                        <p class="memory-caption">Adventures together</p>
+                    </div>
+                    <div class="memory-card">
+                        <div class="memory-image">
+                            <svg viewBox="0 0 300 200"><rect fill="#FFFFE5" width="300" height="200"/><text x="150" y="110" font-size="60" text-anchor="middle">🌅</text></svg>
+                        </div>
+                        <p class="memory-caption">Sunset moments</p>
+                    </div>
+                    <div class="memory-card">
+                        <div class="memory-image">
+                            <svg viewBox="0 0 300 200"><rect fill="#E5FFE5" width="300" height="200"/><text x="150" y="110" font-size="60" text-anchor="middle">🌹</text></svg>
+                        </div>
+                        <p class="memory-caption">Romantic walks</p>
+                    </div>
+                    <div class="memory-card">
+                        <div class="memory-image">
+                            <svg viewBox="0 0 300 200"><rect fill="#F5E5FF" width="300" height="200"/><text x="150" y="110" font-size="60" text-anchor="middle">💫</text></svg>
+                        </div>
+                        <p class="memory-caption">Starry nights</p>
+                    </div>
+                </div>
+                <div class="page-nav">
+                    <button class="btn-nav" onclick="navigateToPage(2)"><i class="fas fa-arrow-left"></i> Back</button>
+                    <button class="btn-nav" onclick="navigateToPage(4)">Next <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 4: What I Love About You -->
+        <section class="page" id="page4">
+            <div class="page-content">
+                <h2 class="page-title">What I Love About You</h2>
+                <div class="love-list">
+                    <div class="love-item" style="animation-delay: 0s;">
+                        <i class="fas fa-heart"></i>
+                        <p>Your beautiful smile that lights up my day</p>
+                    </div>
+                    <div class="love-item" style="animation-delay: 0.2s;">
+                        <i class="fas fa-laugh"></i>
+                        <p>Your infectious laugh that I can never get tired of</p>
+                    </div>
+                    <div class="love-item" style="animation-delay: 0.4s;">
+                        <i class="fas fa-star"></i>
+                        <p>Your kindness and compassion for everyone around you</p>
+                    </div>
+                    <div class="love-item" style="animation-delay: 0.6s;">
+                        <i class="fas fa-brain"></i>
+                        <p>Your intelligence and wisdom</p>
+                    </div>
+                    <div class="love-item" style="animation-delay: 0.8s;">
+                        <i class="fas fa-fire"></i>
+                        <p>Your passion for the things you believe in</p>
+                    </div>
+                    <div class="love-item" style="animation-delay: 1s;">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <p>The way you care for me like I'm your world</p>
+                    </div>
+                </div>
+                <div class="page-nav">
+                    <button class="btn-nav" onclick="navigateToPage(3)"><i class="fas fa-arrow-left"></i> Back</button>
+                    <button class="btn-nav" onclick="navigateToPage(5)">Next <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 5: Funny Moments -->
+        <section class="page" id="page5">
+            <div class="page-content">
+                <h2 class="page-title">Our Funny Moments 😄</h2>
+                <div class="funny-moments">
+                    <div class="funny-card">
+                        <span class="funny-emoji">🤦</span>
+                        <p>That time you walked into a glass door and acted like nothing happened</p>
+                    </div>
+                    <div class="funny-card">
+                        <span class="funny-emoji">😂</span>
+                        <p>When you tried to cook and almost set the kitchen on fire</p>
+                    </div>
+                    <div class="funny-card">
+                        <span class="funny-emoji">🧐</span>
+                        <p>Your impression of a cat that's still hilariously bad</p>
+                    </div>
+                    <div class="funny-card">
+                        <span class="funny-emoji">🤷</span>
+                        <p>When you forgot your own birthday and I had to remind you</p>
+                    </div>
+                    <div class="funny-card">
+                        <span class="funny-emoji">🎤</span>
+                        <p>Your secret karaoke sessions that you think nobody hears</p>
+                    </div>
+                    <div class="funny-card">
+                        <span class="funny-emoji">😴</span>
+                        <p>You falling asleep during romantic movies on purpose</p>
+                    </div>
+                </div>
+                <div class="page-nav">
+                    <button class="btn-nav" onclick="navigateToPage(4)"><i class="fas fa-arrow-left"></i> Back</button>
+                    <button class="btn-nav" onclick="navigateToPage(6)">Next <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 6: Our Journey (Timeline) -->
+        <section class="page" id="page6">
+            <div class="page-content">
+                <h2 class="page-title">Our Beautiful Journey</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>First Meeting</h3>
+                            <p>The day everything changed</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>First Date</h3>
+                            <p>Coffee turned into 5 hours of talking</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>First Kiss</h3>
+                            <p>Under the stars, perfectly magical</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>First "I Love You"</h3>
+                            <p>The most important words I've ever said</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Today</h3>
+                            <p>The best day of my life (so far)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="page-nav">
+                    <button class="btn-nav" onclick="navigateToPage(5)"><i class="fas fa-arrow-left"></i> Back</button>
+                    <button class="btn-nav" onclick="navigateToPage(7)">Next <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 7: Things You Taught Me -->
+        <section class="page" id="page7">
+            <div class="page-content">
+                <h2 class="page-title">Things You Taught Me</h2>
+                <div class="lessons-grid">
+                    <div class="lesson-card">
+                        <div class="card-inner">
+                            <div class="card-front">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <div class="card-back">
+                                <p>True love is patient and kind</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lesson-card">
+                        <div class="card-inner">
+                            <div class="card-front">
+                                <i class="fas fa-smile"></i>
+                            </div>
+                            <div class="card-back">
+                                <p>Happiness is in the little moments</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lesson-card">
+                        <div class="card-inner">
+                            <div class="card-front">
+                                <i class="fas fa-shield-heart"></i>
+                            </div>
+                            <div class="card-back">
+                                <p>It's okay to be vulnerable</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lesson-card">
+                        <div class="card-inner">
+                            <div class="card-front">
+                                <i class="fas fa-hands-holding"></i>
+                            </div>
+                            <div class="card-back">
+                                <p>Together, we can face anything</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p style="text-align: center; margin-top: 30px; font-style: italic; color: #ff69b4;">
+                    Hover over the cards to reveal what you taught me
+                </p>
+                <div class="page-nav">
+                    <button class="btn-nav" onclick="navigateToPage(6)"><i class="fas fa-arrow-left"></i> Back</button>
+                    <button class="btn-nav" onclick="navigateToPage(8)">Next <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 8: My Feelings -->
+        <section class="page" id="page8">
+            <div class="page-content">
+                <h2 class="page-title">My Feelings For You</h2>
+                <div class="emotional-content">
+                    <p class="fade-in-text">
+                        When I think about you, my heart races in a way I never experienced before. 
+                        You've filled my life with colors I didn't know existed. Every moment with you 
+                        feels like a dream, and I'm terrified of waking up.
+                    </p>
+                    <p class="fade-in-text">
+                        You've become my favorite person, my safe place, my home. The way you make me 
+                        feel is indescribable – like I'm worthy, like I matter, like I'm enough. 
+                        You see me, truly see me, and you love me anyway.
+                    </p>
+                    <p class="fade-in-text">
+                        These feelings are deeper than I thought possible. You're not just my love – 
+                        you're my best friend, my inspiration, my reason to smile. I want to spend 
+                        forever making you feel as special as you make me feel every single day.
+                    </p>
+                </div>
+                <div class="page-nav">
+                    <button class="btn-nav" onclick="navigateToPage(7)"><i class="fas fa-arrow-left"></i> Back</button>
+                    <button class="btn-nav" onclick="navigateToPage(9)">Next <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 9: Without You (Dark Theme) -->
+        <section class="page dark-theme" id="page9">
+            <div class="page-content">
+                <h2 class="page-title">Without You...</h2>
+                <div class="dark-content">
+                    <p class="dark-text">
+                        Before you, life was colorless. <br>
+                        I went through the motions, but I wasn't truly living.
+                    </p>
+                    <p class="dark-text">
+                        I didn't know what it meant to wake up excited to text someone. <br>
+                        I didn't know what it meant to miss someone so deeply it hurts.
+                    </p>
+                    <p class="dark-text">
+                        I was incomplete, searching for something I couldn't name. <br>
+                        And then you came into my life...
+                    </p>
+                    <div class="transition-symbol">
+                        <i class="fas fa-arrow-down"></i>
+                    </div>
+                </div>
+                <div class="page-nav">
+                    <button class="btn-nav" onclick="navigateToPage(8)"><i class="fas fa-arrow-left"></i> Back</button>
+                    <button class="btn-nav" onclick="navigateToPage(10)">Next <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 10: You Changed My Life (Before vs After) -->
+        <section class="page" id="page10">
+            <div class="page-content">
+                <h2 class="page-title">You Changed My Life</h2>
+                <div class="before-after">
+                    <div class="before-column">
+                        <h3><i class="fas fa-circle-xmark"></i> Before You</h3>
+                        <ul class="change-list before">
+                            <li>Lost in life</li>
+                            <li>No sense of direction</li>
+                            <li>Lonely</li>
+                            <li>Afraid of the future</li>
+                            <li>Incomplete</li>
+                            <li>Ordinary days</li>
+                        </ul>
+                    </div>
+                    <div class="divider">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="after-column">
+                        <h3><i class="fas fa-check-circle"></i> After You</h3>
+                        <ul class="change-list after">
+                            <li>Found my purpose</li>
+                            <li>Clear vision for tomorrow</li>
+                            <li>Deeply loved</li>
+                            <li>Excited about what's ahead</li>
+                            <li>Whole and complete</li>
+                            <li>Every day feels magical</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="page-nav">
+                    <button class="btn-nav" onclick="navigateToPage(9)"><i class="fas fa-arrow-left"></i> Back</button>
+                    <button class="btn-nav" onclick="navigateToPage(11)">Next <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 11: Future Dreams -->
+        <section class="page" id="page11">
+            <div class="page-content">
+                <h2 class="page-title">Our Future Dreams</h2>
+                <div class="dreams-grid">
+                    <div class="dream-card">
+                        <div class="dream-icon">🏠</div>
+                        <h3>A Home Together</h3>
+                        <p>A cozy place filled with love and laughter where memories are made every day</p>
+                    </div>
+                    <div class="dream-card">
+                        <div class="dream-icon">✈️</div>
+                        <h3>Adventures</h3>
+                        <p>Exploring the world together, creating stories in every corner of the globe</p>
+                    </div>
+                    <div class="dream-card">
+                        <div class="dream-icon">👨‍👩‍👧‍👦</div>
+                        <h3>A Family</h3>
+                        <p>Building our own beautiful family and raising amazing humans together</p>
+                    </div>
+                    <div class="dream-card">
+                        <div class="dream-icon">💍</div>
+                        <h3>Forever Commitment</h3>
+                        <p>A marriage built on trust, love, and the promise of always choosing each other</p>
+                    </div>
+                    <div class="dream-card">
+                        <div class="dream-icon">🌺</div>
+                        <h3>Growing Old Together</h3>
+                        <p>Growing old while looking at you the same way I do today – with pure love</p>
+                    </div>
+                    <div class="dream-card">
+                        <div class="dream-icon">🌟</div>
+                        <h3>Endless Love</h3>
+                        <p>A lifetime of moments, inside jokes, shared dreams, and unconditional love</p>
+                    </div>
+                </div>
+                <div class="page-nav">
+                    <button class="btn-nav" onclick="navigateToPage(10)"><i class="fas fa-arrow-left"></i> Back</button>
+                    <button class="btn-nav" onclick="navigateToPage(12)">Next <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 12: A Surprise -->
+        <section class="page" id="page12">
+            <div class="page-content">
+                <h2 class="page-title">A Surprise For You</h2>
+                <div class="surprise-section">
+                    <p style="margin-bottom: 40px; font-size: 18px; color: #666;">
+                        Are you ready for something amazing? 🎉
+                    </p>
+                    <button class="btn-primary" onclick="triggerSurprise()">
+                        <span>Click for Surprise!</span>
+                        <i class="fas fa-gift"></i>
+                    </button>
+                    <div id="surpriseMessage" class="surprise-message hidden">
+                        <p>🎉 SURPRISE! 🎉</p>
+                        <p style="margin-top: 20px;">I've been planning this moment for so long...</p>
+                    </div>
+                </div>
+                <div class="page-nav">
+                    <button class="btn-nav" onclick="navigateToPage(11)"><i class="fas fa-arrow-left"></i> Back</button>
+                    <button class="btn-nav" onclick="navigateToPage(13)">Next <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 13: Countdown Timer -->
+        <section class="page" id="page13">
+            <div class="page-content">
+                <h2 class="page-title">The Moment Is Near</h2>
+                <div class="countdown-section">
+                    <p style="margin-bottom: 30px; font-size: 20px;">Something momentous is about to happen...</p>
+                    <div class="countdown" id="countdown">
+                        <div class="countdown-box">
+                            <div id="days" class="counter">0</div>
+                            <p>days</p>
+                        </div>
+                        <div class="countdown-box">
+                            <div id="hours" class="counter">0</div>
+                            <p>hours</p>
+                        </div>
+                        <div class="countdown-box">
+                            <div id="minutes" class="counter">0</div>
+                            <p>minutes</p>
+                        </div>
+                        <div class="countdown-box">
+                            <div id="seconds" class="counter">0</div>
+                            <p>seconds</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="page-nav">
+                    <button class="btn-nav" onclick="navigateToPage(12)"><i class="fas fa-arrow-left"></i> Back</button>
+                    <button class="btn-nav" onclick="navigateToPage(14)">Next <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 14: The Proposal Page -->
+        <section class="page" id="page14">
+            <div class="proposal-container">
+                <div class="proposal-content">
+                    <h1 class="proposal-title">
+                        <span style="animation: pulse 1.5s ease-in-out infinite;">❤️</span>
+                        Will You Be Mine Forever?
+                        <span style="animation: pulse 1.5s ease-in-out infinite; animation-delay: 0.3s;">❤️</span>
+                    </h1>
+                    <p class="proposal-subtitle">With all my heart, I ask you...</p>
+                    <div class="proposal-buttons">
+                        <button class="btn-yes" id="yesBtn" onclick="handleYes()">
+                            <i class="fas fa-heart"></i> YES!!! <i class="fas fa-heart"></i>
+                        </button>
+                        <button class="btn-no" id="noBtn" onmouseover="moveButton(event)" onclick="handleNo()">
+                            No, Maybe Later
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Celebration Overlay -->
+        <div id="celebrationOverlay" class="celebration-overlay hidden"></div>
+
+        <!-- Confetti Canvas -->
+        <canvas id="confetti"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
